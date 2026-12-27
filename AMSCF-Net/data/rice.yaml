@@ -1,0 +1,19 @@
+# Rice disease dataset (six classes), YOLO detection format.
+# `path` is resolved relative to this YAML file.
+
+path: datasets            # dataset root: data/datasets
+train: train              # relative to `path`
+val: val
+test: test
+
+# number of classes
+nc: 6
+
+# class names
+names:
+  0: bacterial blight
+  1: leaf streak
+  2: rice blast
+  3: false smut
+  4: sheath blight
+  5: rice tungro disease
