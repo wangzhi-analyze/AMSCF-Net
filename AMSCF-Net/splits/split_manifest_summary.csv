@@ -1,0 +1,8 @@
+class,train_images,val_images,test_images,total_images,train_original_boxes,val_boxes,test_boxes,total_original_boxes
+bacterial blight,459,57,57,573,619,76,79,774
+leaf streak,528,66,66,660,792,98,101,991
+rice blast,491,61,62,614,835,103,108,1046
+false smut,745,93,93,931,931,115,119,1165
+sheath blight,393,49,49,491,570,70,73,713
+rice tungro disease,635,80,80,795,762,95,99,956
+Total,3251,406,407,4064,4509,557,579,5645

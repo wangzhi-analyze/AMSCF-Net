@@ -1,0 +1,19 @@
+image_id,final_file,original_file,class,split,width,height,n_boxes,md5,pHash,capture_date,group_id,notes
+EXAMPLE_0001,example_bacterial_blight_train_1.jpg,RAW_EXAMPLE_0001.HEIC,bacterial blight,train,640,622,1,,,2024-07-12,EXAMPLE_PLOT_A,EXAMPLE ONLY - replace with real data
+EXAMPLE_0002,example_bacterial_blight_val_1.jpg,RAW_EXAMPLE_0002.HEIC,bacterial blight,val,640,621,1,,,2024-07-12,EXAMPLE_PLOT_A,EXAMPLE ONLY - replace with real data
+EXAMPLE_0003,example_bacterial_blight_test_1.jpg,RAW_EXAMPLE_0003.HEIC,bacterial blight,test,621,640,2,,,2024-07-13,EXAMPLE_PLOT_B,EXAMPLE ONLY - replace with real data
+EXAMPLE_0004,example_leaf_streak_train_1.jpg,RAW_EXAMPLE_0004.HEIC,leaf streak,train,640,620,1,,,2024-07-14,EXAMPLE_PLOT_B,EXAMPLE ONLY - replace with real data
+EXAMPLE_0005,example_leaf_streak_val_1.jpg,RAW_EXAMPLE_0005.HEIC,leaf streak,val,640,624,1,,,2024-07-14,EXAMPLE_PLOT_B,EXAMPLE ONLY - replace with real data
+EXAMPLE_0006,example_leaf_streak_test_1.jpg,RAW_EXAMPLE_0006.HEIC,leaf streak,test,640,625,2,,,2024-07-15,EXAMPLE_PLOT_C,EXAMPLE ONLY - replace with real data
+EXAMPLE_0007,example_rice_blast_train_1.jpg,RAW_EXAMPLE_0007.HEIC,rice blast,train,620,640,2,,,2024-07-16,EXAMPLE_PLOT_C,EXAMPLE ONLY - replace with real data
+EXAMPLE_0008,example_rice_blast_val_1.jpg,RAW_EXAMPLE_0008.HEIC,rice blast,val,640,621,1,,,2024-07-16,EXAMPLE_PLOT_C,EXAMPLE ONLY - replace with real data
+EXAMPLE_0009,example_rice_blast_test_1.jpg,RAW_EXAMPLE_0009.HEIC,rice blast,test,640,622,3,,,2024-07-17,EXAMPLE_PLOT_D,EXAMPLE ONLY - replace with real data
+EXAMPLE_0010,example_false_smut_train_1.jpg,RAW_EXAMPLE_0010.HEIC,false smut,train,640,640,1,,,2024-08-01,EXAMPLE_PLOT_D,EXAMPLE ONLY - replace with real data
+EXAMPLE_0011,example_false_smut_val_1.jpg,RAW_EXAMPLE_0011.HEIC,false smut,val,625,624,1,,,2024-08-01,EXAMPLE_PLOT_D,EXAMPLE ONLY - replace with real data
+EXAMPLE_0012,example_false_smut_test_1.jpg,RAW_EXAMPLE_0012.HEIC,false smut,test,618,615,2,,,2024-08-02,EXAMPLE_PLOT_E,EXAMPLE ONLY - replace with real data
+EXAMPLE_0013,example_sheath_blight_train_1.jpg,RAW_EXAMPLE_0013.HEIC,sheath blight,train,640,624,1,,,2024-08-03,EXAMPLE_PLOT_E,EXAMPLE ONLY - replace with real data
+EXAMPLE_0014,example_sheath_blight_val_1.jpg,RAW_EXAMPLE_0014.HEIC,sheath blight,val,640,625,1,,,2024-08-03,EXAMPLE_PLOT_E,EXAMPLE ONLY - replace with real data
+EXAMPLE_0015,example_sheath_blight_test_1.jpg,RAW_EXAMPLE_0015.HEIC,sheath blight,test,622,640,2,,,2024-08-04,EXAMPLE_PLOT_F,EXAMPLE ONLY - replace with real data
+EXAMPLE_0016,example_rice_tungro_train_1.jpg,RAW_EXAMPLE_0016.HEIC,rice tungro disease,train,640,623,1,,,2024-08-05,EXAMPLE_PLOT_F,EXAMPLE ONLY - replace with real data
+EXAMPLE_0017,example_rice_tungro_val_1.jpg,RAW_EXAMPLE_0017.HEIC,rice tungro disease,val,640,623,2,,,2024-08-05,EXAMPLE_PLOT_F,EXAMPLE ONLY - replace with real data
+EXAMPLE_0018,example_rice_tungro_test_1.jpg,RAW_EXAMPLE_0018.HEIC,rice tungro disease,test,626,613,1,,,2024-08-06,EXAMPLE_PLOT_G,EXAMPLE ONLY - replace with real data
